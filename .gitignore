@@ -1,0 +1,25 @@
+# Environnements virtuels
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Dataset (trop lourd pour Git)
+data/
+dataset/
+*.zip
+
+# Modèles entraînés (souvent lourds aussi, à discuter en équipe)
+*.h5
+*.keras
+
+# Fichiers système
+.DS_Store
+.env
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.log
